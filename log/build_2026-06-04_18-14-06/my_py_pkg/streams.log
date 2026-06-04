@@ -1,0 +1,36 @@
+[0.706s] Invoking command in '/home/erick/ros2_ws/src/my_py_pkg': PYTHONPATH=/home/erick/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/erick/ros2_ws/build/my_py_pkg/build install --record /home/erick/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data
+[0.944s] running egg_info
+[0.945s] writing ../../build/my_py_pkg/my_py_pkg.egg-info/PKG-INFO
+[0.945s] writing dependency_links to ../../build/my_py_pkg/my_py_pkg.egg-info/dependency_links.txt
+[0.946s] writing entry points to ../../build/my_py_pkg/my_py_pkg.egg-info/entry_points.txt
+[0.946s] writing requirements to ../../build/my_py_pkg/my_py_pkg.egg-info/requires.txt
+[0.947s] writing top-level names to ../../build/my_py_pkg/my_py_pkg.egg-info/top_level.txt
+[0.948s] reading manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[0.948s] writing manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[0.949s] running build
+[0.949s] running build_py
+[0.949s] copying my_py_pkg/laser_module.py -> /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[0.949s] copying my_py_pkg/main.py -> /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[0.949s] copying my_py_pkg/odometry_module.py -> /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[0.949s] copying my_py_pkg/navigation_module.py -> /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[0.949s] copying my_py_pkg/__init__.py -> /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[0.950s] running install
+[0.950s] running install_lib
+[0.951s] copying /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/laser_module.py -> /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[0.951s] copying /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/main.py -> /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[0.951s] copying /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/odometry_module.py -> /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[0.951s] copying /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/navigation_module.py -> /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[0.951s] copying /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/__init__.py -> /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg
+[0.952s] byte-compiling /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/laser_module.py to laser_module.cpython-310.pyc
+[0.953s] byte-compiling /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/main.py to main.cpython-310.pyc
+[0.954s] byte-compiling /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/odometry_module.py to odometry_module.cpython-310.pyc
+[0.955s] byte-compiling /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/navigation_module.py to navigation_module.cpython-310.pyc
+[0.957s] byte-compiling /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/__init__.py to __init__.cpython-310.pyc
+[0.958s] running install_data
+[0.958s] running install_egg_info
+[0.960s] removing '/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.961s] Copying ../../build/my_py_pkg/my_py_pkg.egg-info to /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg-0.0.0-py3.10.egg-info
+[0.961s] running install_scripts
+[0.981s] Installing robot_controller script to /home/erick/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[0.981s] writing list of installed files to '/home/erick/ros2_ws/build/my_py_pkg/install.log'
+[1.011s] Invoked command in '/home/erick/ros2_ws/src/my_py_pkg' returned '0': PYTHONPATH=/home/erick/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/erick/ros2_ws/build/my_py_pkg/build install --record /home/erick/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data

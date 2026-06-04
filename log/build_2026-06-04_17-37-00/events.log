@@ -1,0 +1,715 @@
+[0.000000] (-) TimerEvent: {}
+[0.000961] (my_py_pkg) JobQueued: {'identifier': 'my_py_pkg', 'dependencies': OrderedDict()}
+[0.001176] (stage) JobQueued: {'identifier': 'stage', 'dependencies': OrderedDict()}
+[0.001327] (stage_ros2) JobQueued: {'identifier': 'stage_ros2', 'dependencies': OrderedDict()}
+[0.001388] (my_py_pkg) JobStarted: {'identifier': 'my_py_pkg'}
+[0.010813] (stage) JobStarted: {'identifier': 'stage'}
+[0.013910] (stage_ros2) JobStarted: {'identifier': 'stage_ros2'}
+[0.099804] (-) TimerEvent: {}
+[0.200542] (-) TimerEvent: {}
+[0.301173] (-) TimerEvent: {}
+[0.328119] (stage) JobProgress: {'identifier': 'stage', 'progress': 'cmake'}
+[0.328551] (stage) Command: {'cmd': ['/usr/bin/cmake', '/home/erick/ros2_ws/src/Stage', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCMAKE_INSTALL_PREFIX=/home/erick/ros2_ws/install/stage'], 'cwd': '/home/erick/ros2_ws/build/stage', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'erick'), ('ROS_PACKAGE_PATH', '/home/erick/ros2_ws/install/stage/share'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/erick/ros2_ws/install/stage_ros2/lib:/home/erick/ros2_ws/install/stage/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/erick'), ('OLDPWD', '/home/erick/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1501'), ('SYSTEMD_EXEC_PID', '1983'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '19356'), ('COLCON_PREFIX_PATH', '/home/erick/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'erick'), ('JOURNAL_STREAM', '8:19561'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/erick/ros2_ws/install/stage/lib/x86_64-linux-gnu/pkgconfig:/home/erick/ros2_ws/install/stage/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'erick'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/erick/ros2_ws/install/stage/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/erick-System-Product-Name:@/tmp/.ICE-unix/1755,unix/erick-System-Product-Name:/tmp/.ICE-unix/1755'), ('INVOCATION_ID', 'a4ca971059ba4b23be949ad2cb67b0e2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:46c2d5a9-470f-43c7-b52f-58bf21faa6ba'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/erick/ros2_ws/build/stage'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/stage')]), 'shell': False}
+[0.334798] (stage_ros2) JobProgress: {'identifier': 'stage_ros2', 'progress': 'cmake'}
+[0.335350] (stage_ros2) Command: {'cmd': ['/usr/bin/cmake', '/home/erick/ros2_ws/src/stage_ros2', '-DCMAKE_INSTALL_PREFIX=/home/erick/ros2_ws/install/stage_ros2'], 'cwd': '/home/erick/ros2_ws/build/stage_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'erick'), ('ROS_PACKAGE_PATH', '/home/erick/ros2_ws/install/stage/share'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/erick/ros2_ws/install/stage_ros2/lib:/home/erick/ros2_ws/install/stage/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/erick'), ('OLDPWD', '/home/erick/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1501'), ('SYSTEMD_EXEC_PID', '1983'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '19356'), ('COLCON_PREFIX_PATH', '/home/erick/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'erick'), ('JOURNAL_STREAM', '8:19561'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/erick/ros2_ws/install/stage/lib/x86_64-linux-gnu/pkgconfig:/home/erick/ros2_ws/install/stage/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'erick'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/erick/ros2_ws/install/stage/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/erick-System-Product-Name:@/tmp/.ICE-unix/1755,unix/erick-System-Product-Name:/tmp/.ICE-unix/1755'), ('INVOCATION_ID', 'a4ca971059ba4b23be949ad2cb67b0e2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:46c2d5a9-470f-43c7-b52f-58bf21faa6ba'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/erick/ros2_ws/build/stage_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/stage:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble')]), 'shell': False}
+[0.399241] (stage) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.401273] (-) TimerEvent: {}
+[0.403271] (stage_ros2) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.470218] (stage) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.472234] (stage_ros2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.478012] (stage) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.479962] (stage_ros2) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.501370] (-) TimerEvent: {}
+[0.560760] (stage_ros2) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.560931] (stage) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.570367] (stage) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.570580] (stage_ros2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.570830] (stage) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.571110] (stage) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.573573] (stage_ros2) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.573704] (stage_ros2) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.574578] (stage) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.574761] (stage_ros2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.601452] (-) TimerEvent: {}
+[0.666481] (stage_ros2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.670538] (stage) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.676362] (stage_ros2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.676641] (stage_ros2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.677283] (stage_ros2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.679455] (stage_ros2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.680735] (stage) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.682531] (stage) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.682690] (stage) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.682765] (stage) StdoutLine: {'line': b'-- Stage version 4.3.0\n'}
+[0.682988] (stage) StdoutLine: {'line': b'-- Operating system is Linux\n'}
+[0.683131] (stage) StdoutLine: {'line': b'-- Installing Libraries to /home/erick/ros2_ws/install/stage/lib\n'}
+[0.683211] (stage) StdoutLine: {'line': b'-- Installing Plugins to /home/erick/ros2_ws/install/stage/lib/Stage-4.3\n'}
+[0.683680] (stage) StdoutLine: {'line': b'-- Build type RELEASE\n'}
+[0.684020] (stage) StdoutLine: {'line': b'-- Checking for libtool\n'}
+[0.694355] (stage) StdoutLine: {'line': b'-- Checking for required libraries...\n'}
+[0.701577] (-) TimerEvent: {}
+[0.709145] (stage) StdoutLine: {'line': b'-- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") \n'}
+[0.721600] (stage) StdoutLine: {'line': b'-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") \n'}
+[0.741281] (stage) StdoutLine: {'line': b'-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") \n'}
+[0.752125] (stage) StdoutLine: {'line': b'-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   \n'}
+[0.762866] (my_py_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_py_pkg', 'build', '--build-base', '/home/erick/ros2_ws/build/my_py_pkg/build', 'install', '--record', '/home/erick/ros2_ws/build/my_py_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/erick/ros2_ws/src/my_py_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'erick', 'ROS_PACKAGE_PATH': '/home/erick/ros2_ws/install/stage/share', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/erick/ros2_ws/install/stage_ros2/lib:/home/erick/ros2_ws/install/stage/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/erick', 'OLDPWD': '/home/erick/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '1501', 'SYSTEMD_EXEC_PID': '1983', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '19356', 'COLCON_PREFIX_PATH': '/home/erick/ros2_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'erick', 'JOURNAL_STREAM': '8:19561', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/erick/ros2_ws/install/stage/lib/x86_64-linux-gnu/pkgconfig:/home/erick/ros2_ws/install/stage/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'erick', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/home/erick/ros2_ws/install/stage/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/erick-System-Product-Name:@/tmp/.ICE-unix/1755,unix/erick-System-Product-Name:/tmp/.ICE-unix/1755', 'INVOCATION_ID': 'a4ca971059ba4b23be949ad2cb67b0e2', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:46c2d5a9-470f-43c7-b52f-58bf21faa6ba', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/erick/ros2_ws/build/my_py_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/erick/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/stage'}, 'shell': False}
+[0.801661] (-) TimerEvent: {}
+[0.853274] (stage_ros2) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.857839] (stage) StdoutLine: {'line': b'-- Found X11: /usr/include   \n'}
+[0.858158] (stage) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so\n'}
+[0.901757] (-) TimerEvent: {}
+[0.926736] (stage) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found\n'}
+[0.927356] (stage) StdoutLine: {'line': b'-- Looking for gethostbyname\n'}
+[0.946296] (stage_ros2) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.990108] (stage_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.993854] (stage) StdoutLine: {'line': b'-- Looking for gethostbyname - found\n'}
+[0.994059] (stage) StdoutLine: {'line': b'-- Looking for connect\n'}
+[0.994480] (stage_ros2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.001846] (-) TimerEvent: {}
+[1.002621] (stage_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.005536] (my_py_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[1.005711] (my_py_pkg) StdoutLine: {'line': b'creating ../../build/my_py_pkg/my_py_pkg.egg-info\n'}
+[1.005776] (my_py_pkg) StdoutLine: {'line': b'writing ../../build/my_py_pkg/my_py_pkg.egg-info/PKG-INFO\n'}
+[1.005836] (my_py_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/my_py_pkg/my_py_pkg.egg-info/dependency_links.txt\n'}
+[1.005893] (my_py_pkg) StdoutLine: {'line': b'writing entry points to ../../build/my_py_pkg/my_py_pkg.egg-info/entry_points.txt\n'}
+[1.005949] (my_py_pkg) StdoutLine: {'line': b'writing requirements to ../../build/my_py_pkg/my_py_pkg.egg-info/requires.txt\n'}
+[1.006003] (my_py_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/my_py_pkg/my_py_pkg.egg-info/top_level.txt\n'}
+[1.006057] (my_py_pkg) StdoutLine: {'line': b"writing manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'\n"}
+[1.006702] (my_py_pkg) StdoutLine: {'line': b"reading manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'\n"}
+[1.007919] (my_py_pkg) StdoutLine: {'line': b"writing manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'\n"}
+[1.008067] (my_py_pkg) StdoutLine: {'line': b'running build\n'}
+[1.008125] (my_py_pkg) StdoutLine: {'line': b'running build_py\n'}
+[1.008179] (my_py_pkg) StdoutLine: {'line': b'creating /home/erick/ros2_ws/build/my_py_pkg/build\n'}
+[1.008232] (my_py_pkg) StdoutLine: {'line': b'creating /home/erick/ros2_ws/build/my_py_pkg/build/lib\n'}
+[1.008286] (my_py_pkg) StdoutLine: {'line': b'creating /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[1.008382] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/__init__.py -> /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[1.008444] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/robot_controller_node.py -> /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[1.008510] (my_py_pkg) StdoutLine: {'line': b'running install\n'}
+[1.008620] (my_py_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[1.009517] (my_py_pkg) StdoutLine: {'line': b'creating /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[1.009840] (my_py_pkg) StdoutLine: {'line': b'copying /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/__init__.py -> /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[1.010087] (my_py_pkg) StdoutLine: {'line': b'copying /home/erick/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/robot_controller_node.py -> /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[1.010841] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/__init__.py to __init__.cpython-310.pyc\n'}
+[1.012416] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/robot_controller_node.py to robot_controller_node.cpython-310.pyc\n'}
+[1.012621] (my_py_pkg) StdoutLine: {'line': b'running install_data\n'}
+[1.012889] (my_py_pkg) StdoutLine: {'line': b'creating /home/erick/ros2_ws/install/my_py_pkg/share/ament_index\n'}
+[1.013079] (my_py_pkg) StdoutLine: {'line': b'creating /home/erick/ros2_ws/install/my_py_pkg/share/ament_index/resource_index\n'}
+[1.013247] (my_py_pkg) StdoutLine: {'line': b'creating /home/erick/ros2_ws/install/my_py_pkg/share/ament_index/resource_index/packages\n'}
+[1.013609] (my_py_pkg) StdoutLine: {'line': b'copying resource/my_py_pkg -> /home/erick/ros2_ws/install/my_py_pkg/share/ament_index/resource_index/packages\n'}
+[1.013757] (my_py_pkg) StdoutLine: {'line': b'copying package.xml -> /home/erick/ros2_ws/install/my_py_pkg/share/my_py_pkg\n'}
+[1.013968] (my_py_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.015175] (stage_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.016532] (my_py_pkg) StdoutLine: {'line': b'Copying ../../build/my_py_pkg/my_py_pkg.egg-info to /home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg-0.0.0-py3.10.egg-info\n'}
+[1.019575] (my_py_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[1.033472] (stage_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.039444] (my_py_pkg) StdoutLine: {'line': b'Installing robot_controller script to /home/erick/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[1.040112] (my_py_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/erick/ros2_ws/build/my_py_pkg/install.log'\n"}
+[1.068809] (stage) StdoutLine: {'line': b'-- Looking for connect - found\n'}
+[1.068975] (stage) StdoutLine: {'line': b'-- Looking for remove\n'}
+[1.080032] (stage_ros2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.082383] (stage_ros2) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.090850] (my_py_pkg) CommandEnded: {'returncode': 0}
+[1.101984] (-) TimerEvent: {}
+[1.103703] (my_py_pkg) JobEnded: {'identifier': 'my_py_pkg', 'rc': 0}
+[1.133618] (stage) StdoutLine: {'line': b'-- Looking for remove - found\n'}
+[1.133794] (stage) StdoutLine: {'line': b'-- Looking for shmat\n'}
+[1.172647] (stage_ros2) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.200026] (stage_ros2) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.202097] (-) TimerEvent: {}
+[1.203461] (stage) StdoutLine: {'line': b'-- Looking for shmat - found\n'}
+[1.203701] (stage) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE\n'}
+[1.238337] (stage_ros2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.245361] (stage_ros2) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.272238] (stage) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE - found\n'}
+[1.303565] (-) TimerEvent: {}
+[1.309503] (stage) StdoutLine: {'line': b'-- Found FLTK: fltk_images;fltk_forms;fltk_gl;fltk  \n'}
+[1.311470] (stage) StdoutLine: {'line': b'-- Checking for optional libraries...\n'}
+[1.311895] (stage) StdoutLine: {'line': b'-- Installation path CMAKE_INSTALL_PREFIX=/home/erick/ros2_ws/install/stage\n'}
+[1.312522] (stage) StdoutLine: {'line': b'-- Configuring libstage\n'}
+[1.319227] (stage_ros2) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.319586] (stage_ros2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.320801] (stage) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[1.321039] (stage) StdoutLine: {'line': b"-- Checking for one of the modules 'playercore>=2.1.0'\n"}
+[1.324015] (stage) StdoutLine: {'line': b'--   * Player not detected. If Player is installed but not detected, check your PKG_CONFIG_PATH.\n'}
+[1.336653] (stage) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.381944] (stage) StdoutLine: {'line': b'-- Generating done\n'}
+[1.383695] (stage) StderrLine: {'line': b'\x1b[33mCMake Warning:\n'}
+[1.383853] (stage) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[1.383913] (stage) StderrLine: {'line': b'\n'}
+[1.383968] (stage) StderrLine: {'line': b'    CATKIN_INSTALL_INTO_PREFIX_ROOT\n'}
+[1.384023] (stage) StderrLine: {'line': b'\n'}
+[1.384111] (stage) StderrLine: {'line': b'\x1b[0m\n'}
+[1.390628] (stage) StdoutLine: {'line': b'-- Build files have been written to: /home/erick/ros2_ws/build/stage\n'}
+[1.392784] (stage_ros2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.393844] (stage_ros2) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.398138] (stage) CommandEnded: {'returncode': 0}
+[1.398707] (stage) JobProgress: {'identifier': 'stage', 'progress': 'build'}
+[1.399776] (stage) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/erick/ros2_ws/build/stage', '--', '-j4', '-l4'], 'cwd': '/home/erick/ros2_ws/build/stage', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'erick'), ('ROS_PACKAGE_PATH', '/home/erick/ros2_ws/install/stage/share'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/erick/ros2_ws/install/stage_ros2/lib:/home/erick/ros2_ws/install/stage/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/erick'), ('OLDPWD', '/home/erick/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1501'), ('SYSTEMD_EXEC_PID', '1983'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '19356'), ('COLCON_PREFIX_PATH', '/home/erick/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'erick'), ('JOURNAL_STREAM', '8:19561'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/erick/ros2_ws/install/stage/lib/x86_64-linux-gnu/pkgconfig:/home/erick/ros2_ws/install/stage/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'erick'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/erick/ros2_ws/install/stage/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/erick-System-Product-Name:@/tmp/.ICE-unix/1755,unix/erick-System-Product-Name:/tmp/.ICE-unix/1755'), ('INVOCATION_ID', 'a4ca971059ba4b23be949ad2cb67b0e2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:46c2d5a9-470f-43c7-b52f-58bf21faa6ba'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/erick/ros2_ws/build/stage'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/stage')]), 'shell': False}
+[1.403646] (-) TimerEvent: {}
+[1.446572] (stage) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/blockgroup.cc.o\x1b[0m\n'}
+[1.446967] (stage) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/block.cc.o\x1b[0m\n'}
+[1.456017] (stage) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/camera.cc.o\x1b[0m\n'}
+[1.456226] (stage) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/color.cc.o\x1b[0m\n'}
+[1.456544] (stage_ros2) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[1.503769] (-) TimerEvent: {}
+[1.505400] (stage_ros2) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.574588] (stage_ros2) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.603879] (-) TimerEvent: {}
+[1.612655] (stage_ros2) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[1.703986] (-) TimerEvent: {}
+[1.704385] (stage_ros2) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[1.716175] (stage_ros2) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.717611] (stage_ros2) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.717813] (stage_ros2) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.720046] (stage_ros2) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.735642] (stage_ros2) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.804107] (-) TimerEvent: {}
+[1.850790] (stage_ros2) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.851142] (stage_ros2) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/erick/ros2_ws/src/stage_ros2/./include;$<BUILD_INTERFACE:/home/erick/ros2_ws/src/stage_ros2/include>\n'}
+[1.851216] (stage_ros2) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.852062] (stage_ros2) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.856596] (stage_ros2) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.856830] (stage_ros2) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.860800] (stage_ros2) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.862656] (stage_ros2) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.864166] (stage_ros2) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.872553] (stage_ros2) StdoutLine: {'line': b"-- Added test 'clang_format' to check C / C++ code style\n"}
+[1.872774] (stage_ros2) StdoutLine: {'line': b"-- Added test 'pycodestyle' to check Python code against some of the style conventions in PEP 8\n"}
+[1.875621] (stage_ros2) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.904262] (-) TimerEvent: {}
+[1.928637] (stage_ros2) StdoutLine: {'line': b'-- Generating done\n'}
+[1.949785] (stage_ros2) StdoutLine: {'line': b'-- Build files have been written to: /home/erick/ros2_ws/build/stage_ros2\n'}
+[1.985200] (stage_ros2) CommandEnded: {'returncode': 0}
+[1.985854] (stage_ros2) JobProgress: {'identifier': 'stage_ros2', 'progress': 'build'}
+[1.986177] (stage_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/erick/ros2_ws/build/stage_ros2', '--', '-j4', '-l4'], 'cwd': '/home/erick/ros2_ws/build/stage_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'erick'), ('ROS_PACKAGE_PATH', '/home/erick/ros2_ws/install/stage/share'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/erick/ros2_ws/install/stage_ros2/lib:/home/erick/ros2_ws/install/stage/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/erick'), ('OLDPWD', '/home/erick/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1501'), ('SYSTEMD_EXEC_PID', '1983'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '19356'), ('COLCON_PREFIX_PATH', '/home/erick/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'erick'), ('JOURNAL_STREAM', '8:19561'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/erick/ros2_ws/install/stage/lib/x86_64-linux-gnu/pkgconfig:/home/erick/ros2_ws/install/stage/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'erick'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/erick/ros2_ws/install/stage/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/erick-System-Product-Name:@/tmp/.ICE-unix/1755,unix/erick-System-Product-Name:/tmp/.ICE-unix/1755'), ('INVOCATION_ID', 'a4ca971059ba4b23be949ad2cb67b0e2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:46c2d5a9-470f-43c7-b52f-58bf21faa6ba'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/erick/ros2_ws/build/stage_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/stage:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble')]), 'shell': False}
+[2.004776] (-) TimerEvent: {}
+[2.089721] (stage_ros2) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/stage_node.dir/src/vehicle.cpp.o\x1b[0m\n'}
+[2.093798] (stage_ros2) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/stage_node.dir/src/stage_node.cpp.o\x1b[0m\n'}
+[2.094906] (stage_ros2) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/stage_node.dir/src/ranger.cpp.o\x1b[0m\n'}
+[2.098729] (stage_ros2) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/stage_node.dir/src/camera.cpp.o\x1b[0m\n'}
+[2.104905] (-) TimerEvent: {}
+[2.205243] (-) TimerEvent: {}
+[2.305542] (-) TimerEvent: {}
+[2.405889] (-) TimerEvent: {}
+[2.506362] (-) TimerEvent: {}
+[2.607184] (-) TimerEvent: {}
+[2.707517] (-) TimerEvent: {}
+[2.809514] (-) TimerEvent: {}
+[2.909840] (-) TimerEvent: {}
+[3.010235] (-) TimerEvent: {}
+[3.110598] (-) TimerEvent: {}
+[3.210975] (-) TimerEvent: {}
+[3.311964] (-) TimerEvent: {}
+[3.412300] (-) TimerEvent: {}
+[3.513570] (-) TimerEvent: {}
+[3.554672] (stage) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/file_manager.cc.o\x1b[0m\n'}
+[3.615562] (-) TimerEvent: {}
+[3.717561] (-) TimerEvent: {}
+[3.817865] (-) TimerEvent: {}
+[3.887016] (stage) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/gl.cc.o\x1b[0m\n'}
+[3.917974] (-) TimerEvent: {}
+[4.018387] (-) TimerEvent: {}
+[4.022641] (stage) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/logentry.cc.o\x1b[0m\n'}
+[4.121567] (-) TimerEvent: {}
+[4.221992] (-) TimerEvent: {}
+[4.322311] (-) TimerEvent: {}
+[4.425572] (-) TimerEvent: {}
+[4.525890] (-) TimerEvent: {}
+[4.628567] (-) TimerEvent: {}
+[4.672690] (stage) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model.cc.o\x1b[0m\n'}
+[4.728679] (-) TimerEvent: {}
+[4.829077] (-) TimerEvent: {}
+[4.929498] (-) TimerEvent: {}
+[5.029892] (-) TimerEvent: {}
+[5.131798] (-) TimerEvent: {}
+[5.232215] (-) TimerEvent: {}
+[5.333786] (-) TimerEvent: {}
+[5.434097] (-) TimerEvent: {}
+[5.508018] (stage) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_actuator.cc.o\x1b[0m\n'}
+[5.534215] (-) TimerEvent: {}
+[5.634554] (-) TimerEvent: {}
+[5.734872] (-) TimerEvent: {}
+[5.835187] (-) TimerEvent: {}
+[5.935519] (-) TimerEvent: {}
+[6.035948] (-) TimerEvent: {}
+[6.136355] (-) TimerEvent: {}
+[6.236791] (-) TimerEvent: {}
+[6.338970] (-) TimerEvent: {}
+[6.439306] (-) TimerEvent: {}
+[6.539931] (-) TimerEvent: {}
+[6.556560] (stage) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_blinkenlight.cc.o\x1b[0m\n'}
+[6.642574] (-) TimerEvent: {}
+[6.743799] (-) TimerEvent: {}
+[6.845585] (-) TimerEvent: {}
+[6.948591] (-) TimerEvent: {}
+[7.049001] (-) TimerEvent: {}
+[7.149417] (-) TimerEvent: {}
+[7.194628] (stage) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_blobfinder.cc.o\x1b[0m\n'}
+[7.251586] (-) TimerEvent: {}
+[7.352598] (-) TimerEvent: {}
+[7.452977] (-) TimerEvent: {}
+[7.553329] (-) TimerEvent: {}
+[7.656565] (-) TimerEvent: {}
+[7.756873] (-) TimerEvent: {}
+[7.857192] (-) TimerEvent: {}
+[7.957569] (-) TimerEvent: {}
+[8.058292] (-) TimerEvent: {}
+[8.158727] (-) TimerEvent: {}
+[8.260568] (-) TimerEvent: {}
+[8.362611] (-) TimerEvent: {}
+[8.462921] (-) TimerEvent: {}
+[8.565276] (-) TimerEvent: {}
+[8.665582] (-) TimerEvent: {}
+[8.691230] (stage) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_bumper.cc.o\x1b[0m\n'}
+[8.765690] (-) TimerEvent: {}
+[8.827634] (stage) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_callbacks.cc.o\x1b[0m\n'}
+[8.865793] (-) TimerEvent: {}
+[8.966107] (-) TimerEvent: {}
+[9.066434] (-) TimerEvent: {}
+[9.170271] (-) TimerEvent: {}
+[9.270557] (-) TimerEvent: {}
+[9.304910] (stage) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_camera.cc.o\x1b[0m\n'}
+[9.370666] (-) TimerEvent: {}
+[9.470970] (-) TimerEvent: {}
+[9.571399] (-) TimerEvent: {}
+[9.671725] (-) TimerEvent: {}
+[9.772150] (-) TimerEvent: {}
+[9.872469] (-) TimerEvent: {}
+[9.972895] (-) TimerEvent: {}
+[10.074795] (-) TimerEvent: {}
+[10.175213] (-) TimerEvent: {}
+[10.193529] (stage) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_draw.cc.o\x1b[0m\n'}
+[10.275491] (-) TimerEvent: {}
+[10.375805] (-) TimerEvent: {}
+[10.476235] (-) TimerEvent: {}
+[10.578682] (-) TimerEvent: {}
+[10.679260] (-) TimerEvent: {}
+[10.780242] (-) TimerEvent: {}
+[10.880898] (-) TimerEvent: {}
+[10.982786] (-) TimerEvent: {}
+[11.084578] (-) TimerEvent: {}
+[11.186569] (-) TimerEvent: {}
+[11.203645] (stage) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_fiducial.cc.o\x1b[0m\n'}
+[11.286672] (-) TimerEvent: {}
+[11.387106] (-) TimerEvent: {}
+[11.412626] (stage) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_gripper.cc.o\x1b[0m\n'}
+[11.487214] (-) TimerEvent: {}
+[11.587619] (-) TimerEvent: {}
+[11.690570] (-) TimerEvent: {}
+[11.790915] (-) TimerEvent: {}
+[11.882627] (stage) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_lightindicator.cc.o\x1b[0m\n'}
+[11.891021] (-) TimerEvent: {}
+[11.993568] (-) TimerEvent: {}
+[12.093861] (-) TimerEvent: {}
+[12.196564] (-) TimerEvent: {}
+[12.296880] (-) TimerEvent: {}
+[12.399566] (-) TimerEvent: {}
+[12.500010] (-) TimerEvent: {}
+[12.600415] (-) TimerEvent: {}
+[12.700874] (-) TimerEvent: {}
+[12.804567] (-) TimerEvent: {}
+[12.904906] (-) TimerEvent: {}
+[13.005262] (-) TimerEvent: {}
+[13.081739] (stage) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_position.cc.o\x1b[0m\n'}
+[13.108553] (-) TimerEvent: {}
+[13.211574] (-) TimerEvent: {}
+[13.314590] (-) TimerEvent: {}
+[13.414948] (-) TimerEvent: {}
+[13.515273] (-) TimerEvent: {}
+[13.615569] (-) TimerEvent: {}
+[13.718565] (-) TimerEvent: {}
+[13.805093] (stage) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/model_ranger.cc.o\x1b[0m\n'}
+[13.818670] (-) TimerEvent: {}
+[13.921570] (-) TimerEvent: {}
+[14.021895] (-) TimerEvent: {}
+[14.122205] (-) TimerEvent: {}
+[14.222535] (-) TimerEvent: {}
+[14.322849] (-) TimerEvent: {}
+[14.423268] (-) TimerEvent: {}
+[14.523577] (-) TimerEvent: {}
+[14.623909] (-) TimerEvent: {}
+[14.729578] (-) TimerEvent: {}
+[14.829908] (-) TimerEvent: {}
+[14.923445] (stage) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/option.cc.o\x1b[0m\n'}
+[14.930012] (-) TimerEvent: {}
+[15.030307] (-) TimerEvent: {}
+[15.132572] (-) TimerEvent: {}
+[15.207566] (stage) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/powerpack.cc.o\x1b[0m\n'}
+[15.232691] (-) TimerEvent: {}
+[15.333115] (-) TimerEvent: {}
+[15.433565] (-) TimerEvent: {}
+[15.533996] (-) TimerEvent: {}
+[15.634445] (-) TimerEvent: {}
+[15.734775] (-) TimerEvent: {}
+[15.835103] (-) TimerEvent: {}
+[15.937573] (-) TimerEvent: {}
+[16.037911] (-) TimerEvent: {}
+[16.139568] (-) TimerEvent: {}
+[16.240987] (-) TimerEvent: {}
+[16.344566] (-) TimerEvent: {}
+[16.444872] (-) TimerEvent: {}
+[16.545180] (-) TimerEvent: {}
+[16.645501] (-) TimerEvent: {}
+[16.745814] (-) TimerEvent: {}
+[16.800985] (stage) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/region.cc.o\x1b[0m\n'}
+[16.846585] (-) TimerEvent: {}
+[16.873456] (stage) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/stage.cc.o\x1b[0m\n'}
+[16.946697] (-) TimerEvent: {}
+[17.047217] (-) TimerEvent: {}
+[17.147571] (-) TimerEvent: {}
+[17.250732] (-) TimerEvent: {}
+[17.352024] (-) TimerEvent: {}
+[17.354658] (stage) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/texture_manager.cc.o\x1b[0m\n'}
+[17.452144] (-) TimerEvent: {}
+[17.552582] (-) TimerEvent: {}
+[17.657569] (-) TimerEvent: {}
+[17.757875] (-) TimerEvent: {}
+[17.858193] (-) TimerEvent: {}
+[17.958536] (-) TimerEvent: {}
+[17.972310] (stage) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/typetable.cc.o\x1b[0m\n'}
+[18.060271] (-) TimerEvent: {}
+[18.160560] (-) TimerEvent: {}
+[18.260976] (-) TimerEvent: {}
+[18.361296] (-) TimerEvent: {}
+[18.463911] (-) TimerEvent: {}
+[18.564237] (-) TimerEvent: {}
+[18.665716] (-) TimerEvent: {}
+[18.681250] (stage) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/world.cc.o\x1b[0m\n'}
+[18.765839] (-) TimerEvent: {}
+[18.866239] (-) TimerEvent: {}
+[18.966846] (-) TimerEvent: {}
+[19.067424] (-) TimerEvent: {}
+[19.168044] (-) TimerEvent: {}
+[19.271574] (-) TimerEvent: {}
+[19.371884] (-) TimerEvent: {}
+[19.421719] (stage) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/worldfile.cc.o\x1b[0m\n'}
+[19.471994] (-) TimerEvent: {}
+[19.552539] (stage) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/canvas.cc.o\x1b[0m\n'}
+[19.572108] (-) TimerEvent: {}
+[19.672526] (-) TimerEvent: {}
+[19.772845] (-) TimerEvent: {}
+[19.873186] (-) TimerEvent: {}
+[19.973572] (-) TimerEvent: {}
+[20.073991] (-) TimerEvent: {}
+[20.174530] (-) TimerEvent: {}
+[20.272416] (stage) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/options_dlg.cc.o\x1b[0m\n'}
+[20.276063] (-) TimerEvent: {}
+[20.376401] (-) TimerEvent: {}
+[20.476765] (-) TimerEvent: {}
+[20.577150] (-) TimerEvent: {}
+[20.677576] (-) TimerEvent: {}
+[20.779019] (-) TimerEvent: {}
+[20.879379] (-) TimerEvent: {}
+[20.979708] (-) TimerEvent: {}
+[21.082550] (-) TimerEvent: {}
+[21.182927] (-) TimerEvent: {}
+[21.283367] (-) TimerEvent: {}
+[21.340183] (stage_ros2) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libstage_node.so\x1b[0m\n'}
+[21.383580] (-) TimerEvent: {}
+[21.484044] (-) TimerEvent: {}
+[21.584507] (-) TimerEvent: {}
+[21.684962] (-) TimerEvent: {}
+[21.744006] (stage) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/vis_strip.cc.o\x1b[0m\n'}
+[21.785094] (-) TimerEvent: {}
+[21.888572] (-) TimerEvent: {}
+[21.898575] (stage) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/worldgui.cc.o\x1b[0m\n'}
+[21.988757] (-) TimerEvent: {}
+[22.089111] (-) TimerEvent: {}
+[22.189451] (-) TimerEvent: {}
+[22.289811] (-) TimerEvent: {}
+[22.369673] (stage) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stage.dir/ancestor.cc.o\x1b[0m\n'}
+[22.389922] (-) TimerEvent: {}
+[22.490235] (-) TimerEvent: {}
+[22.590729] (-) TimerEvent: {}
+[22.692341] (-) TimerEvent: {}
+[22.774192] (stage_ros2) StdoutLine: {'line': b'[ 71%] Built target stage_node\n'}
+[22.792453] (-) TimerEvent: {}
+[22.796282] (stage_ros2) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/stage_ros2.dir/src/main.cpp.o\x1b[0m\n'}
+[22.893156] (-) TimerEvent: {}
+[22.993500] (-) TimerEvent: {}
+[23.095687] (-) TimerEvent: {}
+[23.195993] (-) TimerEvent: {}
+[23.296286] (-) TimerEvent: {}
+[23.396560] (-) TimerEvent: {}
+[23.496851] (-) TimerEvent: {}
+[23.597155] (-) TimerEvent: {}
+[23.697561] (-) TimerEvent: {}
+[23.789663] (stage) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX shared library libstage.so\x1b[0m\n'}
+[23.797663] (-) TimerEvent: {}
+[23.897953] (-) TimerEvent: {}
+[23.960400] (stage) StdoutLine: {'line': b'[ 57%] Built target stage\n'}
+[23.979757] (stage) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object libstage/CMakeFiles/stagebinary.dir/main.cc.o\x1b[0m\n'}
+[23.979943] (stage) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/fasr.dir/fasr.cc.o\x1b[0m\n'}
+[23.998054] (-) TimerEvent: {}
+[24.101556] (-) TimerEvent: {}
+[24.201853] (-) TimerEvent: {}
+[24.302154] (-) TimerEvent: {}
+[24.402454] (-) TimerEvent: {}
+[24.502758] (-) TimerEvent: {}
+[24.603056] (-) TimerEvent: {}
+[24.703352] (-) TimerEvent: {}
+[24.803669] (-) TimerEvent: {}
+[24.904004] (-) TimerEvent: {}
+[24.966411] (stage) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared module fasr.so\x1b[0m\n'}
+[24.989460] (stage) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX executable stage\x1b[0m\n'}
+[24.996865] (stage) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/source.dir/source.cc.o\x1b[0m\n'}
+[25.004118] (-) TimerEvent: {}
+[25.100867] (stage) StdoutLine: {'line': b'[ 66%] Built target fasr\n'}
+[25.105559] (-) TimerEvent: {}
+[25.122259] (stage) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/sink.dir/sink.cc.o\x1b[0m\n'}
+[25.145641] (stage) StdoutLine: {'line': b'[ 67%] Built target stagebinary\n'}
+[25.173145] (stage) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/wander.dir/wander.cc.o\x1b[0m\n'}
+[25.205661] (-) TimerEvent: {}
+[25.306537] (-) TimerEvent: {}
+[25.407663] (-) TimerEvent: {}
+[25.510573] (-) TimerEvent: {}
+[25.610881] (-) TimerEvent: {}
+[25.711216] (-) TimerEvent: {}
+[25.811559] (-) TimerEvent: {}
+[25.911887] (-) TimerEvent: {}
+[26.012211] (-) TimerEvent: {}
+[26.067568] (stage) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared module sink.so\x1b[0m\n'}
+[26.112368] (-) TimerEvent: {}
+[26.178575] (stage) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared module source.so\x1b[0m\n'}
+[26.182970] (stage) StdoutLine: {'line': b'[ 72%] Built target sink\n'}
+[26.188928] (stage) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/pioneer_flocking.dir/pioneer_flocking.cc.o\x1b[0m\n'}
+[26.206904] (stage) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/rasterize.dir/rasterize.cc.o\x1b[0m\n'}
+[26.211607] (stage) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared module wander.so\x1b[0m\n'}
+[26.214596] (-) TimerEvent: {}
+[26.315020] (-) TimerEvent: {}
+[26.325797] (stage) StdoutLine: {'line': b'[ 77%] Built target wander\n'}
+[26.348884] (stage) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/lasernoise.dir/lasernoise.cc.o\x1b[0m\n'}
+[26.415128] (-) TimerEvent: {}
+[26.422640] (stage) StdoutLine: {'line': b'[ 79%] Built target source\n'}
+[26.463735] (stage) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/dynamic.dir/dynamic.cc.o\x1b[0m\n'}
+[26.515208] (-) TimerEvent: {}
+[26.615555] (-) TimerEvent: {}
+[26.715859] (-) TimerEvent: {}
+[26.817564] (-) TimerEvent: {}
+[26.917881] (-) TimerEvent: {}
+[27.018194] (-) TimerEvent: {}
+[27.118530] (-) TimerEvent: {}
+[27.218833] (-) TimerEvent: {}
+[27.219120] (stage) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX shared module rasterize.so\x1b[0m\n'}
+[27.318950] (-) TimerEvent: {}
+[27.419424] (-) TimerEvent: {}
+[27.434744] (stage) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking CXX shared module pioneer_flocking.so\x1b[0m\n'}
+[27.444128] (stage) StdoutLine: {'line': b'[ 84%] Built target rasterize\n'}
+[27.465154] (stage) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/fasr2.dir/fasr2.cc.o\x1b[0m\n'}
+[27.519568] (-) TimerEvent: {}
+[27.622574] (-) TimerEvent: {}
+[27.688381] (stage) StdoutLine: {'line': b'[ 86%] Built target pioneer_flocking\n'}
+[27.692824] (stage) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking CXX shared module lasernoise.so\x1b[0m\n'}
+[27.722692] (-) TimerEvent: {}
+[27.740603] (stage) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding CXX object worlds/benchmark/CMakeFiles/expand_swarm.dir/expand_swarm.cc.o\x1b[0m\n'}
+[27.782671] (stage_ros2) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable stage_ros2\x1b[0m\n'}
+[27.822806] (-) TimerEvent: {}
+[27.833591] (stage) StdoutLine: {'line': b'[ 89%] Built target lasernoise\n'}
+[27.851653] (stage) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding CXX object examples/ctrl/CMakeFiles/fasr2.dir/astar/findpath.cpp.o\x1b[0m\n'}
+[27.924610] (-) TimerEvent: {}
+[28.025787] (-) TimerEvent: {}
+[28.126220] (-) TimerEvent: {}
+[28.226563] (-) TimerEvent: {}
+[28.302246] (stage) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX shared module dynamic.so\x1b[0m\n'}
+[28.329888] (-) TimerEvent: {}
+[28.430506] (-) TimerEvent: {}
+[28.530992] (-) TimerEvent: {}
+[28.537543] (stage) StdoutLine: {'line': b'[ 93%] Built target dynamic\n'}
+[28.588519] (stage) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding CXX object worlds/benchmark/CMakeFiles/expand_pioneer.dir/expand_pioneer.cc.o\x1b[0m\n'}
+[28.631092] (-) TimerEvent: {}
+[28.731422] (-) TimerEvent: {}
+[28.831802] (-) TimerEvent: {}
+[28.919980] (stage) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX shared module expand_swarm.so\x1b[0m\n'}
+[28.934563] (-) TimerEvent: {}
+[28.986103] (stage_ros2) StdoutLine: {'line': b'[100%] Built target stage_ros2\n'}
+[29.007962] (stage_ros2) CommandEnded: {'returncode': 0}
+[29.008811] (stage_ros2) JobProgress: {'identifier': 'stage_ros2', 'progress': 'install'}
+[29.025249] (stage_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/erick/ros2_ws/build/stage_ros2'], 'cwd': '/home/erick/ros2_ws/build/stage_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'erick'), ('ROS_PACKAGE_PATH', '/home/erick/ros2_ws/install/stage/share'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/erick/ros2_ws/install/stage_ros2/lib:/home/erick/ros2_ws/install/stage/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/erick'), ('OLDPWD', '/home/erick/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1501'), ('SYSTEMD_EXEC_PID', '1983'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '19356'), ('COLCON_PREFIX_PATH', '/home/erick/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'erick'), ('JOURNAL_STREAM', '8:19561'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/erick/ros2_ws/install/stage/lib/x86_64-linux-gnu/pkgconfig:/home/erick/ros2_ws/install/stage/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'erick'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/erick/ros2_ws/install/stage/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/erick-System-Product-Name:@/tmp/.ICE-unix/1755,unix/erick-System-Product-Name:/tmp/.ICE-unix/1755'), ('INVOCATION_ID', 'a4ca971059ba4b23be949ad2cb67b0e2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:46c2d5a9-470f-43c7-b52f-58bf21faa6ba'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/erick/ros2_ws/build/stage_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/stage:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble')]), 'shell': False}
+[29.034704] (-) TimerEvent: {}
+[29.035956] (stage_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[29.036455] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/environment/library_path.sh\n'}
+[29.036627] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/environment/library_path.dsv\n'}
+[29.036792] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//launch\n'}
+[29.036985] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//launch/stage.launch.py\n'}
+[29.037275] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//world\n'}
+[29.037964] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//world/new_cave.world\n'}
+[29.038193] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//world/include\n'}
+[29.038262] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//world/include/pioneer2dx.inc\n'}
+[29.039635] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//world/include/robots.inc\n'}
+[29.039837] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//world/bitmaps\n'}
+[29.039901] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//world/bitmaps/new_cave.png\n'}
+[29.039960] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config\n'}
+[29.040018] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz\n'}
+[29.040075] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz/cave_seven_robots.rviz\n'}
+[29.040132] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz/lines.rviz\n'}
+[29.040189] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz/cave.rviz\n'}
+[29.040246] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz/cave_three_robots.rviz\n'}
+[29.040303] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz/robot_ns_depth.rviz\n'}
+[29.040359] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz/robot0.rviz\n'}
+[29.040416] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/rviz/robot_ns.rviz\n'}
+[29.040472] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/teleop_twist_joy\n'}
+[29.043806] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2//config/teleop_twist_joy/f710.config.yaml\n'}
+[29.043990] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/lib/libstage_node.so\n'}
+[29.046652] (stage_ros2) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage_ros2/lib/libstage_node.so" to ""\n'}
+[29.046832] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/lib/stage_ros2/stage_ros2\n'}
+[29.047160] (stage_ros2) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage_ros2/lib/stage_ros2/stage_ros2" to ""\n'}
+[29.047326] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/ament_index/resource_index/package_run_dependencies/stage_ros2\n'}
+[29.047694] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/ament_index/resource_index/parent_prefix_path/stage_ros2\n'}
+[29.047903] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/environment/ament_prefix_path.sh\n'}
+[29.048036] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/environment/ament_prefix_path.dsv\n'}
+[29.048155] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/environment/path.sh\n'}
+[29.048276] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/environment/path.dsv\n'}
+[29.048410] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/local_setup.bash\n'}
+[29.048558] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/local_setup.sh\n'}
+[29.048690] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/local_setup.zsh\n'}
+[29.048810] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/local_setup.dsv\n'}
+[29.048932] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/package.dsv\n'}
+[29.051604] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/ament_index/resource_index/packages/stage_ros2\n'}
+[29.052003] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/cmake/stage_ros2Config.cmake\n'}
+[29.052102] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/cmake/stage_ros2Config-version.cmake\n'}
+[29.052173] (stage_ros2) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage_ros2/share/stage_ros2/package.xml\n'}
+[29.052874] (stage_ros2) CommandEnded: {'returncode': 0}
+[29.094064] (stage_ros2) JobEnded: {'identifier': 'stage_ros2', 'rc': 0}
+[29.102959] (stage) StdoutLine: {'line': b'[ 96%] Built target expand_swarm\n'}
+[29.134802] (-) TimerEvent: {}
+[29.235107] (-) TimerEvent: {}
+[29.335510] (-) TimerEvent: {}
+[29.368837] (stage) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX shared module fasr2.so\x1b[0m\n'}
+[29.435619] (-) TimerEvent: {}
+[29.488141] (stage) StdoutLine: {'line': b'[ 98%] Built target fasr2\n'}
+[29.535731] (-) TimerEvent: {}
+[29.636091] (-) TimerEvent: {}
+[29.686641] (stage) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared module expand_pioneer.so\x1b[0m\n'}
+[29.736202] (-) TimerEvent: {}
+[29.791562] (stage) StdoutLine: {'line': b'[100%] Built target expand_pioneer\n'}
+[29.809211] (stage) CommandEnded: {'returncode': 0}
+[29.810188] (stage) JobProgress: {'identifier': 'stage', 'progress': 'install'}
+[29.810514] (stage) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/erick/ros2_ws/build/stage'], 'cwd': '/home/erick/ros2_ws/build/stage', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'erick'), ('ROS_PACKAGE_PATH', '/home/erick/ros2_ws/install/stage/share'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/erick/ros2_ws/install/stage_ros2/lib:/home/erick/ros2_ws/install/stage/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/erick'), ('OLDPWD', '/home/erick/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1501'), ('SYSTEMD_EXEC_PID', '1983'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '19356'), ('COLCON_PREFIX_PATH', '/home/erick/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'erick'), ('JOURNAL_STREAM', '8:19561'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/erick/ros2_ws/install/stage/lib/x86_64-linux-gnu/pkgconfig:/home/erick/ros2_ws/install/stage/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'erick'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/erick/ros2_ws/install/stage/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/erick-System-Product-Name:@/tmp/.ICE-unix/1755,unix/erick-System-Product-Name:/tmp/.ICE-unix/1755'), ('INVOCATION_ID', 'a4ca971059ba4b23be949ad2cb67b0e2'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/my_py_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:46c2d5a9-470f-43c7-b52f-58bf21faa6ba'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/erick/ros2_ws/build/stage'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/erick/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/erick/ros2_ws/install/stage_ros2:/home/erick/ros2_ws/install/stage')]), 'shell': False}
+[29.817297] (stage) StdoutLine: {'line': b'-- Install configuration: "RELEASE"\n'}
+[29.817534] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/pkgconfig/stage.pc\n'}
+[29.817664] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/cmake/Stage/stage-config.cmake\n'}
+[29.817784] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/cmake/Stage/stage-config-version.cmake\n'}
+[29.817959] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/bin/stage\n'}
+[29.818227] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/bin/stage" to ""\n'}
+[29.818339] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/libstage.so.4.3.0\n'}
+[29.818907] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/libstage.so\n'}
+[29.819017] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/include/Stage-4.3/stage.hh\n'}
+[29.819638] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/fasr.so\n'}
+[29.819880] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/fasr.so" to ""\n'}
+[29.819976] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/sink.so\n'}
+[29.820147] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/sink.so" to ""\n'}
+[29.820271] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/source.so\n'}
+[29.820454] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/source.so" to ""\n'}
+[29.820592] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/wander.so\n'}
+[29.820758] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/wander.so" to ""\n'}
+[29.820884] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/pioneer_flocking.so\n'}
+[29.821037] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/pioneer_flocking.so" to ""\n'}
+[29.821153] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/rasterize.so\n'}
+[29.821298] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/rasterize.so" to ""\n'}
+[29.821409] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/lasernoise.so\n'}
+[29.821568] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/lasernoise.so" to ""\n'}
+[29.821684] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/dynamic.so\n'}
+[29.821844] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/dynamic.so" to ""\n'}
+[29.821954] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/fasr2.so\n'}
+[29.822167] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/fasr2.so" to ""\n'}
+[29.822432] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/blue.png\n'}
+[29.822588] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/death.png\n'}
+[29.822704] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/green.png\n'}
+[29.822824] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/logo.png\n'}
+[29.822908] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/mains.png\n'}
+[29.823028] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/mainspower.png\n'}
+[29.823137] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/question_mark.png\n'}
+[29.823234] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/red.png\n'}
+[29.823331] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/stagelogo.png\n'}
+[29.823438] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/stall-old.png\n'}
+[29.823518] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/stall.png\n'}
+[29.823611] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/assets/rgb.txt\n'}
+[29.823701] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/rgb.txt\n'}
+[29.823984] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/amcl-sonar.cfg\n'}
+[29.824076] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/autolab.cfg\n'}
+[29.824167] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/camera.cfg\n'}
+[29.824252] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/everything.cfg\n'}
+[29.824342] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/lsp_test.cfg\n'}
+[29.824436] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/mbicp.cfg\n'}
+[29.824537] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/nd.cfg\n'}
+[29.824631] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/roomba.cfg\n'}
+[29.824725] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/simple.cfg\n'}
+[29.824820] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/test.cfg\n'}
+[29.824907] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/uoa_robotics_lab.cfg\n'}
+[29.825000] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/vfh.cfg\n'}
+[29.825058] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wavefront-remote.cfg\n'}
+[29.825116] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wavefront.cfg\n'}
+[29.825191] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi.cfg\n'}
+[29.825270] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/SFU.world\n'}
+[29.825350] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/autolab.world\n'}
+[29.825429] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/camera.world\n'}
+[29.825515] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/circuit.world\n'}
+[29.825596] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/everything.world\n'}
+[29.825674] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/fasr.world\n'}
+[29.825752] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/fasr2.world\n'}
+[29.825830] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/fasr_plan.world\n'}
+[29.825908] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/large.world\n'}
+[29.825992] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/lsp_test.world\n'}
+[29.826054] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/mbicp.world\n'}
+[29.826129] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/pioneer_flocking.world\n'}
+[29.826208] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/pioneer_follow.world\n'}
+[29.826286] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/pioneer_walle.world\n'}
+[29.826365] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/roomba.world\n'}
+[29.826444] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/sensor_noise_demo.world\n'}
+[29.826530] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/sensor_noise_module_demo.world\n'}
+[29.826614] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/simple.world\n'}
+[29.826693] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/uoa_robotics_lab.world\n'}
+[29.826772] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi.world\n'}
+[29.826851] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/beacons.inc\n'}
+[29.826929] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/chatterbox.inc\n'}
+[29.827004] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/hokuyo.inc\n'}
+[29.827080] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/irobot.inc\n'}
+[29.827160] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/map.inc\n'}
+[29.827242] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/objects.inc\n'}
+[29.827299] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/pantilt.inc\n'}
+[29.827375] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/pioneer.inc\n'}
+[29.827454] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/sick.inc\n'}
+[29.827542] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/ubot.inc\n'}
+[29.827615] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/uoa_robotics_lab_models.inc\n'}
+[29.827692] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/walle.inc\n'}
+[29.827769] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/cfggen.sh\n'}
+[29.827847] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/test.sh\n'}
+[29.827918] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/worldgen.sh\n'}
+[29.828156] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/expand_swarm.so\n'}
+[29.828396] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/expand_swarm.so" to ""\n'}
+[29.828474] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/lib/Stage-4.3/expand_pioneer.so\n'}
+[29.828703] (stage) StdoutLine: {'line': b'-- Set runtime path of "/home/erick/ros2_ws/install/stage/lib/Stage-4.3/expand_pioneer.so" to ""\n'}
+[29.828900] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/889_05.png\n'}
+[29.828993] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/SFU_1200x615.png\n'}
+[29.829230] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/SRI-AIC-kwing.png\n'}
+[29.829320] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/autolab.png\n'}
+[29.829398] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/cave.png\n'}
+[29.829475] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/cave_compact.png\n'}
+[29.829563] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/cave_filled.png\n'}
+[29.829637] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/frieburg.png\n'}
+[29.829743] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/ghost.png\n'}
+[29.829819] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/hospital.png\n'}
+[29.829930] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/hospital_section.png\n'}
+[29.830015] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/human_outline.png\n'}
+[29.830098] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/mbicp.png\n'}
+[29.830266] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/rink.png\n'}
+[29.830345] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/sal2.png\n'}
+[29.830429] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/simple_rooms.png\n'}
+[29.830541] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/space_invader.png\n'}
+[29.830608] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/submarine.png\n'}
+[29.830688] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/submarine_small.png\n'}
+[29.830764] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/table.png\n'}
+[29.830841] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/bitmaps/uoa_robotics_lab.png\n'}
+[29.831034] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/commando.world\n'}
+[29.831124] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/hosp_wifi.world\n'}
+[29.831200] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/hosp_wifi_5.world\n'}
+[29.831278] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/wifi.world\n'}
+[29.831355] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/wifi_itu.world\n'}
+[29.831433] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/wifi_logdistance.world\n'}
+[29.831560] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/wifi_ray.world\n'}
+[29.831761] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/wifi_simple.world\n'}
+[29.831897] (stage) StdoutLine: {'line': b'-- Installing: /home/erick/ros2_ws/install/stage/share/stage/worlds/wifi/map.inc\n'}
+[29.833274] (stage) CommandEnded: {'returncode': 0}
+[29.836338] (-) TimerEvent: {}
+[29.861028] (stage) JobEnded: {'identifier': 'stage', 'rc': 0}
+[29.861983] (-) EventReactorShutdown: {}

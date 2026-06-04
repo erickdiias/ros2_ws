@@ -1,0 +1,4 @@
+Invoking command in '/home/erick/ros2_ws/build/stage': /usr/bin/cmake --build /home/erick/ros2_ws/build/stage -- -j4 -l4
+Invoked command in '/home/erick/ros2_ws/build/stage' returned '0': /usr/bin/cmake --build /home/erick/ros2_ws/build/stage -- -j4 -l4
+Invoking command in '/home/erick/ros2_ws/build/stage': /usr/bin/cmake --install /home/erick/ros2_ws/build/stage
+Invoked command in '/home/erick/ros2_ws/build/stage' returned '0': /usr/bin/cmake --install /home/erick/ros2_ws/build/stage
