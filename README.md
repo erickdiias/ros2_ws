@@ -55,7 +55,7 @@ ros2 launch stage_ros2 stage.launch.py world:=new_cave \
 
 ```bash
 source ~/ros2_ws/install/setup.bash
-ros2 run my_py_pkg waypoint_follower
+ros2 run my_py_pkg robot_controller
 ```
 
 ---
@@ -91,7 +91,7 @@ A sequência de waypoints foi definida manualmente para contornar os obstáculos
 
 ## Vídeo de Demonstração
 
-🎥 Link: _\<inserir link do YouTube aqui\>_
+🎥 Link: _\<[inserir link do YouTube aqui](https://youtu.be/Qyi_tCfmu68)\>_
 
 ---
 
